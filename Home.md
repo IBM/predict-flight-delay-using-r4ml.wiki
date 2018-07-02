@@ -59,7 +59,7 @@ This Code Pattern will walk the user through the following conceptual steps:
 
 ## Blog
 
-COMING SOON!
+* https://aloknsingh.wordpress.com/2018/07/02/r4ml-airline-delay-prediction-using-svm/
 
 ## Links
 
